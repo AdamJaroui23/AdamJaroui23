@@ -1,8 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Adam%20Jaroui&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&textBg=false"/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=If%20life%20gets%20harder%2C%20you%20can%20be%20harder%20(if%20you%20know%20what%20I%20mean)" alt="Typing introduction" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Adam%20Jaroui&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%"/>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=AdamJaroui23">
@@ -20,20 +16,11 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://github.com/AdamJaroui23">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AdamJaroui23&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="AdamJaroui23's GitHub Stats" />
-  </a>
   <img src="https://streak-stats.demolab.com/?user=AdamJaroui23&theme=radical&hide_border=true&cache_seconds=86400" alt="AdamJaroui23's GitHub Streak" width="49%" />
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=AdamJaroui23&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Adam Jaroui's GitHub Trophies" />
+  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
 </p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=AdamJaroui23&theme=radical&radius=10" alt="AdamJaroui23's Activity Graph" />
-</p>
-<div align="center">
-  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
-</div>
 
 
 ## 🛠️ Languages & Tools
@@ -93,4 +80,3 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
 </p>
-
